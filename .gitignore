@@ -41,3 +41,9 @@ desktop.ini
 # Backup files
 *.bak
 *.tmp
+
+# Project backup and temporary files
+*_backup.md
+*_safety_backup.md
+*_preview.txt
+ERD_debug.txt
