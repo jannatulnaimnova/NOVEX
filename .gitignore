@@ -1,6 +1,8 @@
+
 # Python
 __pycache__/
 *.py[cod]
+*.pyo
 .venv/
 venv/
 env/
@@ -10,20 +12,32 @@ db.sqlite3
 media/
 staticfiles/
 
-# Environment variables
+# Environment Variables
 .env
 .env.*
 
-# Node
+# Node.js
 node_modules/
 dist/
 build/
 
-# IDE and OS
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
 .vscode/
 .idea/
+
+# Operating System
 .DS_Store
 Thumbs.db
+desktop.ini
 
 # Logs
 *.log
+
+# Backup files
+*.bak
+*.tmp
